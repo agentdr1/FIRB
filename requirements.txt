@@ -1,0 +1,11 @@
+torch>=2.1
+pytorch-lightning>=2.1
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+h5py>=3.8
+pyyaml>=6.0
+einops>=0.7
+# optional experiment tracking (enable with --wandb)
+wandb>=0.16
